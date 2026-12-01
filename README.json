@@ -21,7 +21,7 @@
                 "open_issues": 79,
                 "owner": "mxrch",
                 "repo": "GHunt",
-                "stars": 19929,
+                "stars": 19933,
                 "topics": [
                   "google",
                   "hideandsec",
@@ -86,7 +86,7 @@
                 "open_issues": 15,
                 "owner": "iojw",
                 "repo": "socialscan",
-                "stars": 1876,
+                "stars": 1875,
                 "topics": [
                   "cli",
                   "email",
@@ -148,7 +148,7 @@
                 "open_issues": 122,
                 "owner": "megadose",
                 "repo": "holehe",
-                "stars": 15808,
+                "stars": 15822,
                 "topics": [
                   "ebay",
                   "email",
@@ -185,7 +185,7 @@
                 "open_issues": 16,
                 "owner": "antoniaci",
                 "repo": "blackbird",
-                "stars": 10359,
+                "stars": 10373,
                 "topics": [
                   "cybersecurity",
                   "osint",
@@ -207,11 +207,11 @@
                 "id": 162998479,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-30T05:15:54Z",
-                "open_issues": 429,
+                "last_commit": "2026-12-01T05:17:52Z",
+                "open_issues": 455,
                 "owner": "sherlock-project",
                 "repo": "sherlock",
-                "stars": 119460,
+                "stars": 120007,
                 "topics": [
                   "cli",
                   "cti",
@@ -266,11 +266,11 @@
                 "id": 275386910,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-30T06:31:53Z",
-                "open_issues": 48,
+                "last_commit": "2026-12-01T17:09:41Z",
+                "open_issues": 75,
                 "owner": "soxoj",
                 "repo": "maigret",
-                "stars": 41455,
+                "stars": 41495,
                 "topics": [
                   "cli",
                   "cybersecurity",
@@ -435,7 +435,7 @@
                 "open_issues": 9,
                 "owner": "Datalux",
                 "repo": "Osintgram",
-                "stars": 15971,
+                "stars": 15994,
                 "topics": [
                   "analysis",
                   "hacking",
@@ -491,7 +491,7 @@
                 "open_issues": 84,
                 "owner": "drawrowfly",
                 "repo": "tiktok-scraper",
-                "stars": 5271,
+                "stars": 5273,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:19:27.695Z"
@@ -509,10 +509,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-29T17:01:57Z",
-                "open_issues": 63,
+                "open_issues": 65,
                 "owner": "instaloader",
                 "repo": "instaloader",
-                "stars": 14035,
+                "stars": 14042,
                 "topics": [
                   "downloader",
                   "instagram",
@@ -653,7 +653,7 @@
                 "open_issues": 49,
                 "owner": "prose-intelligence-ltd",
                 "repo": "Telepathy-Community",
-                "stars": 1269,
+                "stars": 1272,
                 "topics": [
                   "owner-al"
                 ]
@@ -676,7 +676,7 @@
                 "open_issues": 89,
                 "owner": "python273",
                 "repo": "vk_api",
-                "stars": 1366,
+                "stars": 1368,
                 "topics": [
                   "api-wrapper",
                   "python",
@@ -704,7 +704,7 @@
                 "open_issues": 10,
                 "owner": "techgaun",
                 "repo": "github-dorks",
-                "stars": 3311,
+                "stars": 3313,
                 "topics": [
                   "dork",
                   "dorker",
@@ -766,7 +766,7 @@
                 "open_issues": 9,
                 "owner": "1N3",
                 "repo": "Sn1per",
-                "stars": 11594,
+                "stars": 11600,
                 "topics": [
                   "attack-surface",
                   "attack-surface-management",
@@ -831,7 +831,7 @@
                 "open_issues": 7,
                 "owner": "spipm",
                 "repo": "Depixelization_poc",
-                "stars": 4533,
+                "stars": 4532,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:19:27.695Z"
@@ -880,7 +880,7 @@
                 "open_issues": 21,
                 "owner": "elceef",
                 "repo": "dnstwist",
-                "stars": 5798,
+                "stars": 5799,
                 "topics": [
                   "dns",
                   "domains",
@@ -952,7 +952,7 @@
                 "id": 422834607,
                 "language": null,
                 "license": "CC0-1.0",
-                "last_commit": "2026-11-30T02:26:39Z",
+                "last_commit": "2026-12-01T02:31:00Z",
                 "open_issues": 0,
                 "owner": "ipverse",
                 "repo": "country-ip-blocks",
@@ -1000,11 +1000,11 @@
                 "id": 1212922,
                 "language": "Python",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-24T22:15:00Z",
+                "last_commit": "2026-12-01T16:37:16Z",
                 "open_issues": 16,
                 "owner": "laramies",
                 "repo": "theHarvester",
-                "stars": 18491,
+                "stars": 18507,
                 "topics": [
                   "blueteam",
                   "discovery",
@@ -1078,10 +1078,10 @@
                 "language": "Go",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-24T07:39:10Z",
-                "open_issues": 26,
+                "open_issues": 27,
                 "owner": "OJ",
                 "repo": "gobuster",
-                "stars": 14365,
+                "stars": 14371,
                 "topics": [
                   "dns",
                   "go",
@@ -1140,7 +1140,7 @@
                 "open_issues": 254,
                 "owner": "aboul3la",
                 "repo": "Sublist3r",
-                "stars": 11102,
+                "stars": 11106,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:19:27.695Z"
@@ -1178,11 +1178,11 @@
                 "id": 90356372,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-30T11:18:21Z",
-                "open_issues": 153,
+                "last_commit": "2026-12-01T09:48:22Z",
+                "open_issues": 155,
                 "owner": "ArchiveBox",
                 "repo": "ArchiveBox",
-                "stars": 29128,
+                "stars": 29136,
                 "topics": [
                   "archivebox",
                   "backups",
@@ -1245,7 +1245,7 @@
                 "open_issues": 4,
                 "owner": "darkoperator",
                 "repo": "dnsrecon",
-                "stars": 3097,
+                "stars": 3098,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:19:27.695Z"
@@ -1304,11 +1304,11 @@
                 "id": 333483116,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T11:22:08Z",
+                "last_commit": "2026-12-01T17:13:32Z",
                 "open_issues": 383,
                 "owner": "dgtlmoon",
                 "repo": "changedetection.io",
-                "stars": 36140,
+                "stars": 36172,
                 "topics": [
                   "back-in-stock",
                   "change-alert",
@@ -1395,11 +1395,11 @@
                 "id": 906022,
                 "language": "JavaScript",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-30T01:24:18Z",
-                "open_issues": 73,
+                "last_commit": "2026-11-30T23:47:03Z",
+                "open_issues": 70,
                 "owner": "gildas-lormeau",
                 "repo": "SingleFile",
-                "stars": 23042,
+                "stars": 23055,
                 "topics": [
                   "annotations",
                   "archive",
@@ -1439,7 +1439,7 @@
                 "open_issues": 18,
                 "owner": "infosec-au",
                 "repo": "altdns",
-                "stars": 2512,
+                "stars": 2513,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:19:27.695Z"
@@ -1488,7 +1488,7 @@
                 "open_issues": 40,
                 "owner": "lanmaster53",
                 "repo": "recon-ng",
-                "stars": 6074,
+                "stars": 6077,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:19:27.695Z"
@@ -1662,7 +1662,7 @@
                 "open_issues": 416,
                 "owner": "robertdavidgraham",
                 "repo": "masscan",
-                "stars": 26196,
+                "stars": 26200,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:19:27.695Z"
@@ -1708,10 +1708,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-25T18:54:48Z",
-                "open_issues": 84,
+                "open_issues": 85,
                 "owner": "thp",
                 "repo": "urlwatch",
-                "stars": 3145,
+                "stars": 3146,
                 "topics": [
                   "automation",
                   "monitor",
@@ -1737,7 +1737,7 @@
                 "open_issues": 55,
                 "owner": "urbanadventurer",
                 "repo": "WhatWeb",
-                "stars": 7038,
+                "stars": 7043,
                 "topics": [
                   "application-security",
                   "appsec",
@@ -1802,11 +1802,11 @@
                 "id": 307260205,
                 "language": "Python",
                 "license": "Unlicense",
-                "last_commit": "2026-11-24T18:07:09Z",
-                "open_issues": 2801,
+                "last_commit": "2026-12-01T06:21:05Z",
+                "open_issues": 2779,
                 "owner": "yt-dlp",
                 "repo": "yt-dlp",
-                "stars": 211770,
+                "stars": 212127,
                 "topics": [
                   "cli",
                   "downloader",
@@ -1912,11 +1912,11 @@
                 "id": 25164176,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-30T09:37:14Z",
+                "last_commit": "2026-12-01T17:44:25Z",
                 "open_issues": 18,
                 "owner": "horsicq",
                 "repo": "DIE-engine",
-                "stars": 3392,
+                "stars": 3393,
                 "topics": [
                   "binary-analysis",
                   "disassembler",
@@ -1945,11 +1945,11 @@
                 "id": 272815213,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T08:26:05Z",
+                "last_commit": "2026-12-01T16:09:45Z",
                 "open_issues": 332,
                 "owner": "mandiant",
                 "repo": "capa",
-                "stars": 6374,
+                "stars": 6377,
                 "topics": [
                   "binary-analysis",
                   "gsoc-2026",
@@ -2012,11 +2012,11 @@
                 "id": 3482588,
                 "language": "PHP",
                 "license": "MIT",
-                "last_commit": "2026-11-30T11:11:27Z",
+                "last_commit": "2026-12-01T17:14:08Z",
                 "open_issues": 13,
                 "owner": "danielmiessler",
                 "repo": "SecLists",
-                "stars": 75051,
+                "stars": 75079,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:19:27.695Z"
@@ -2075,11 +2075,11 @@
                 "id": 231109256,
                 "language": "Python",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-27T13:53:05Z",
-                "open_issues": 94,
+                "last_commit": "2026-12-01T07:15:32Z",
+                "open_issues": 104,
                 "owner": "intelowlproject",
                 "repo": "IntelOwl",
-                "stars": 4839,
+                "stars": 4842,
                 "topics": [
                   "cyber-security",
                   "cyber-threat-intelligence",
@@ -2121,7 +2121,7 @@
                 "open_issues": 21,
                 "owner": "laramies",
                 "repo": "metagoofil",
-                "stars": 1379,
+                "stars": 1380,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:19:27.695Z"
@@ -2138,11 +2138,11 @@
                 "id": 120834196,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-21T03:54:02Z",
+                "last_commit": "2026-12-01T08:57:06Z",
                 "open_issues": 0,
                 "owner": "ninoseki",
                 "repo": "mitaka",
-                "stars": 1898,
+                "stars": 1901,
                 "topics": [
                   "chrome-extension",
                   "osint",
@@ -2164,11 +2164,11 @@
                 "id": 3914697,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-10-12T00:57:41Z",
-                "open_issues": 69,
+                "last_commit": "2026-12-01T17:25:15Z",
+                "open_issues": 70,
                 "owner": "simsong",
                 "repo": "bulk_extractor",
-                "stars": 1452,
+                "stars": 1453,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:19:27.695Z"
@@ -2186,10 +2186,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-04-13T19:43:06Z",
-                "open_issues": 424,
+                "open_issues": 425,
                 "owner": "smicallef",
                 "repo": "spiderfoot",
-                "stars": 25114,
+                "stars": 25162,
                 "topics": [
                   "attacksurface",
                   "cti",
@@ -2304,7 +2304,7 @@
                 "open_issues": 28,
                 "owner": "blaCCkHatHacEEkr",
                 "repo": "PENTESTING-BIBLE",
-                "stars": 14032,
+                "stars": 14035,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:19:27.695Z"
@@ -2325,7 +2325,7 @@
                 "open_issues": 109,
                 "owner": "botcrypto-io",
                 "repo": "awesome-crypto-trading-bots",
-                "stars": 2572,
+                "stars": 2574,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -2349,10 +2349,10 @@
                 "language": null,
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-29T22:05:08Z",
-                "open_issues": 4,
+                "open_issues": 3,
                 "owner": "jivoi",
                 "repo": "awesome-osint",
-                "stars": 31456,
+                "stars": 31502,
                 "topics": [
                   "awesome-list",
                   "osint",
@@ -2395,10 +2395,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-30T03:49:51Z",
-                "open_issues": 3038,
+                "open_issues": 3095,
                 "owner": "public-apis",
                 "repo": "public-apis",
-                "stars": 502176,
+                "stars": 502421,
                 "topics": [
                   "api",
                   "apis",
@@ -2427,7 +2427,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T11:30:17.678Z",
+    "last_updated": "2026-12-01T19:10:21.308Z",
     "original_repository_info": {
       "archived": false,
       "description": "Another Comprehensive Collection of OSINT Tools and Notes",
